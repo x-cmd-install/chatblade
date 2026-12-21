@@ -38,7 +38,7 @@ Total: **833** lines of code across **15** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,577 · **Forks**: 83 · **Open issues**: 58 · **Contributors**: 18
+- **Stars**: 2,576 · **Forks**: 83 · **Open issues**: 58 · **Contributors**: 18
 
 ## Totals (cumulative)
 
@@ -48,12 +48,21 @@ Total: **833** lines of code across **15** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last720d | 2024-12-30 | 0 | 0 | 0 | 0 | 4 | 2 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last720d | 2024-12-31 | 0 | 0 | 0 | 0 | 4 | 2 |
+
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/chatblade). **10** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.7.0` | ✅ latest |
+| Nix unstable | `0.7.0` | ✅ latest |
 
 ## Improve this data
 
@@ -64,4 +73,4 @@ Install metadata for chatblade lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:22Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:07:17Z._
