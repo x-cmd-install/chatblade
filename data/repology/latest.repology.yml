@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: chatblade
+  visiblename: chatblade
+  version: 0.7.0
+  origversion: null
+  status: newest
+  summary: CLI Swiss Army Knife for ChatGPT
+  maintainers:
+    - nixpkgs.bu5hq@simplelogin.com
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: chatblade
+  visiblename: chatblade
+  version: 0.7.0
+  origversion: null
+  status: newest
+  summary: CLI Swiss Army Knife for ChatGPT
+  maintainers:
+    - nixpkgs.bu5hq@simplelogin.com
+  licenses:
+    - GPL-3.0-only
 - repo: aur
   srcname: chatblade
   binname: chatblade
@@ -62,28 +84,6 @@
     - nixpkgs.bu5hq@simplelogin.com
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: chatblade
-  visiblename: chatblade
-  version: 0.7.0
-  origversion: null
-  status: newest
-  summary: CLI Swiss Army Knife for ChatGPT
-  maintainers:
-    - nixpkgs.bu5hq@simplelogin.com
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: chatblade
-  visiblename: chatblade
-  version: 0.7.0
-  origversion: null
-  status: newest
-  summary: CLI Swiss Army Knife for ChatGPT
-  maintainers:
-    - nixpkgs.bu5hq@simplelogin.com
-  licenses:
-    - GPL-3.0-only
 - repo: nix_stable_26_05
   srcname: chatblade
   visiblename: chatblade
@@ -115,5 +115,17 @@
   summary: CLI Swiss Army Knife for ChatGPT
   maintainers:
     - nixpkgs.bu5hq@simplelogin.com
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: chatblade
+  binname: chatblade
+  visiblename: chatblade
+  version: 0.7.0
+  origversion: 0.7.0-3
+  status: newest
+  summary: A CLI Swiss Army Knife for ChatGPT
+  maintainers:
+    - fallback-mnt-vaur@repology
   licenses:
     - GPL-3.0-only
